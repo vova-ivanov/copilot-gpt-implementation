@@ -513,3 +513,4 @@ export const apiEndpoint = api.apiEndpoint;
 export const cognitoUserPoolId = userPool.id;
 export const cognitoClientId = userPoolClient.id;
 export const cognitoDomain = userPoolDomain.domain.apply(domain => `https://${domain}.auth.us-west-2.amazoncognito.com`);
+export const s3BucketName = siteBucket.bucket;
